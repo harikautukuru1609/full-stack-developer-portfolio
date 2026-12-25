@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Portfolio is a single page in src/routes/index.tsx with its content held in data arrays at the top of the file; uploaded media is referenced through .asset.json pointers in src/assets. Why: one place to update content, no binaries in the repo.
