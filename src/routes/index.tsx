@@ -50,8 +50,7 @@ const FEATURED = [
     summary:
       "A full-stack planner where students create an account, sign in and log their study sessions from a personal dashboard.",
     stack: ["React", "Node.js", "Express", "Authentication"],
-    live: "https://smart-study-planner-frontend-1.onrender.com",
-    liveAlt: "https://smart-study-planner-frontend-pad1.onrender.com/#dashboard",
+    live: "https://smart-study-planner-frontend-pad1.onrender.com/#dashboard",
     code: "https://github.com/harikautukuru1609/Smart-Study-Planner",
   },
   {
@@ -333,18 +332,6 @@ function Index() {
                       Live demo
                       <ArrowUpRight className="size-4" aria-hidden="true" />
                     </a>
-                    {project.liveAlt ? (
-                      <a
-                        href={project.liveAlt}
-                        target="_blank"
-                        rel="noreferrer"
-                        aria-label={`Dashboard demo of ${project.name}`}
-                        className={BTN_PRIMARY}
-                      >
-                        Dashboard demo
-                        <ArrowUpRight className="size-4" aria-hidden="true" />
-                      </a>
-                    ) : null}
                     <a
                       href={project.code}
                       target="_blank"
