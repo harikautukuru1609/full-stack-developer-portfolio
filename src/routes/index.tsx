@@ -50,7 +50,7 @@ const FEATURED = [
     summary:
       "A full-stack planner where students create an account, sign in and log their study sessions from a personal dashboard.",
     stack: ["React", "Node.js", "Express", "Authentication"],
-    live: "https://smart-study-planner-javs.onrender.com/",
+    live: "https://smart-study-planner-frontend-1.onrender.com",
     code: "https://github.com/harikautukuru1609/Smart-Study-Planner",
   },
   {
