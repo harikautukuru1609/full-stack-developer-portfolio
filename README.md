@@ -1,24 +1,61 @@
-# Full-Stack Developer Portfolio
+# Utukuru Harika — Developer Portfolio
 
-https://github.com/harikautukuru1609/Income-Expense-Tracker ,https://github.com/harikautukuru1609/E-Commerce-Storefront,https://github.com/harikautukuru1609/Task-Management-System,https://github.com/harikautukuru1609/Smart-Study-Planner.git,https://income-expense-tracker-9iuf.onrender.com,https://e-commerce-storefront-2qn2.onrender.com,https://task-management-system-9oda.onrender.com,https://smart-study-planner-16.onrender.com/login.give me the proffesional protifolio
+A single-page portfolio presenting my projects, skills, internships, education and certifications.
 
-This project was built with [Lovable](https://lovable.dev).
+**Live site:** https://fourfold-dev-showcase.lovable.app
 
-## Build with Lovable
+## Features
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/56fd0095-63c8-46a7-9f6e-737aff27d64d).
+- Introduction with photo, key numbers and a resume download
+- Project cards with live demo and source code links
+- Skills, internships, education and certifications sections
+- Contact section with email, LinkedIn and GitHub links
+- Dark violet and cyan design that adapts to phones and computers
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## Featured projects
 
-## Development
+| Project | Built with | Live demo | Source code |
+| --- | --- | --- | --- |
+| Smart Study Planner | React, Node.js, Express | [Open](https://smart-study-planner-frontend-1.onrender.com) | [Code](https://github.com/harikautukuru1609/Smart-Study-Planner) |
+| E-Commerce Storefront | React, React Router, Context API, Vite | [Open](https://e-commerce-storefront-2qn2.onrender.com) | [Code](https://github.com/harikautukuru1609/E-Commerce-Storefront) |
+| Task Management System | Node.js, Express, MongoDB, Mongoose | [Open](https://task-management-system-9oda.onrender.com) | [Code](https://github.com/harikautukuru1609/Task-Management-System) |
+| Income & Expense Tracker | HTML, CSS, JavaScript | [Open](https://income-expense-tracker-9iuf.onrender.com) | [Code](https://github.com/harikautukuru1609/Income-Expense-Tracker) |
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Technologies used
+
+- React 19 and TypeScript
+- TanStack Start and TanStack Router
+- Tailwind CSS 4
+- Vite
+- Lucide icons
+
+## Run it locally
+
+You need [Node.js](https://nodejs.org) and [Bun](https://bun.sh).
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+git clone https://github.com/harikautukuru1609/full-stack-developer-portfolio.git
+cd full-stack-developer-portfolio
+bun install
+bun run dev
 ```
+
+Then open the address shown in the terminal.
+
+## Project structure
+
+```text
+src/
+  routes/index.tsx    Portfolio page and its content
+  routes/__root.tsx   Page title, description and fonts
+  styles.css          Colours and design styles
+  assets/             References to the photo and resume
+```
+
+## Contact
+
+- Email: harikautukuru@gmail.com
+- LinkedIn: [Utukuru Harika](https://www.linkedin.com/in/utukuru-harika-908084355)
+- GitHub: [harikautukuru1609](https://github.com/harikautukuru1609)
+
+Built with [Lovable](https://lovable.dev).
