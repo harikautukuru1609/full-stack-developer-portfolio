@@ -194,11 +194,11 @@ function Index() {
         <section className="relative">
           <div className="absolute inset-0 bg-grid" aria-hidden="true" />
           <div
-            className="absolute -left-40 -top-40 size-[32rem] rounded-full bg-primary/10 blur-3xl"
+            className="absolute -left-40 -top-40 size-[32rem] rounded-full bg-primary/25 blur-3xl"
             aria-hidden="true"
           />
           <div
-            className="absolute -right-40 top-40 size-[28rem] rounded-full bg-brand/5 blur-3xl"
+            className="absolute -right-40 top-40 size-[28rem] rounded-full bg-brand/15 blur-3xl"
             aria-hidden="true"
           />
           <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 pb-20 pt-14 sm:px-8 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:pb-28 lg:pt-24">
